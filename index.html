@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Eventos en JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Tipos de Eventos en JavaScript Laboratorio 2</h1>
+
+<div class="contenedor">
+
+    <div class="evento" onclick="eventoClick()">Click</div>
+
+    <div class="evento" ondblclick="eventoDobleClick()">Doble click</div>
+
+    <div class="evento" onmouseover="eventoMouseOver(this)">Mouse over</div>
+
+    <div class="evento" onmouseout="eventoMouseOut(this)">Mouse out</div>
+
+    <input class="evento" type="text" placeholder="Presiona una tecla"
+           onkeydown="eventoKeyDown()">
+
+    <input class="evento" type="text" placeholder="Suelta la tecla"
+           onkeyup="eventoKeyUp()">
+
+    <input class="evento" type="text" placeholder="Selecciona el campo"
+           onfocus="eventoFocus()">
+
+    <select class="evento" onchange="eventoChange()">
+        <option>Selecciona una opción</option>
+        <option>Opción 1</option>
+        <option>Opción 2</option>
+    </select>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

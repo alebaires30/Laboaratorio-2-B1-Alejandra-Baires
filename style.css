@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdeef5; /* fondo rosa muy suave */
+    text-align: center;
+}
+
+h1 {
+    color: #b53471;
+    margin-bottom: 30px;
+}
+
+/* Contenedor en forma de cuadricula */
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* Cuadrito individual de cada evento */
+.evento {
+    background-color: #f8a5c2; /* rosa principal */
+    padding: 25px;
+    border-radius: 14px;
+    font-weight: bold;
+    color: #6d214f;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse */
+.evento:hover {
+    background-color: #f78fb3;
+    transform: translateY(-3px);
+}
+
+/* Inputs y select con el mismo estilo */
+input.evento,
+select.evento {
+    border: none;
+    outline: none;
+    background-color: #fbcfe0;
+    color: #6d214f;
+    text-align: center;
+}
+
+/* Placeholder rosita */
+input::placeholder {
+    color: #a64d79;
+}
